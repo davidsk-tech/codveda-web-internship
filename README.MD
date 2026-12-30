@@ -1,44 +1,60 @@
 # Codveda Web Development Internship Projects
 
-## Author
-David Samba Kambinda
+A collection of practical web development tasks completed by **David Samba Kambinda** during the Codveda Technologies internship.
 
-## Overview
-This repository contains my completed tasks for the Codveda Web Development Internship.
+[Live portfolio](https://davidsk-tech.github.io/codveda-web-internship/) · [Live To-Do app](https://davidsk-tech.github.io/codveda-web-internship/todo/) · [GitHub profile](https://github.com/davidsk-tech)
 
----
+## Project 1 — Personal portfolio
 
-## Level 1 – Personal Portfolio Website
-**Tasks Completed:**  
-- Build a simple static website  
-- JavaScript form validation and DOM interaction  
+A responsive, multi-page website for showcasing projects, technical skills and experience.
 
-**Features:**
-- Multi-page site (Home, About, Contact)
-- Responsive design
-- Navigation between pages
+**Highlights**
+- Home, About and Contact pages with shared navigation and styling.
+- Responsive layout using HTML and CSS.
+- Client-side contact-form validation exercise (static site; no message-delivery backend).
+- Direct links to the project source and task manager.
 
-**Tech Used:**  
-HTML, CSS, JavaScript
+## Project 2 — To-Do List application
 
----
+A browser-based task manager built with vanilla JavaScript.
 
-## Level 2 – To-Do List Application
-**Tasks Completed:**  
-- Build a dynamic To-Do app using JavaScript  
+**Highlights**
+- Add, complete and delete tasks.
+- Filter all, active and completed tasks; clear completed items.
+- Automatically persist tasks in browser localStorage.
+- Validate blank input, render user-entered text using textContent, and handle malformed stored JSON.
 
-**Features:**
-- Add tasks
-- Delete tasks
-- Mark tasks as complete
-- Tasks persist after refresh using localStorage
+## Run locally
 
-**Tech Used:**  
-HTML, CSS, JavaScript, localStorage
+No package manager or build tooling is required. Clone the repository and serve the published folder:
 
----
+```bash
+git clone https://github.com/davidsk-tech/codveda-web-internship.git
+cd codveda-web-internship
+python -m http.server 8000 --directory docs
+```
 
-## Repository Structure
-- david-portfolio/
-- david-todo-app-level2/
-- docs/ (for GitHub Pages live site)
+Open `http://localhost:8000/` for the portfolio or `http://localhost:8000/todo/` for the task manager. Python 3 is only needed for the optional local server.
+
+## Repository structure
+
+```text
+david-portfolio/          Original portfolio project
+david-todo-app-level2/    Original JavaScript task manager
+docs/                    GitHub Pages deployment
+  todo/                  Published task manager
+```
+
+## Try it
+
+For the task manager, add a sample task, mark it completed, select the Active and Done filters, then reload. The task should remain saved in the same browser. The application stores tasks locally, not in a remote database.
+
+## Technologies
+
+HTML5 · CSS3 · JavaScript · DOM · localStorage · Git · GitHub Pages
+
+## Next steps
+
+Accessibility improvements, automated browser tests, and a reliable contact method for the portfolio.
+
+**Author:** [David Samba Kambinda](https://github.com/davidsk-tech)
