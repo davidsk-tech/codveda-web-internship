@@ -11,7 +11,7 @@ A responsive, multi-page website for showcasing projects, technical skills and e
 **Highlights**
 - Home, About and Contact pages with shared navigation and styling.
 - Responsive layout using HTML and CSS.
-- Client-side contact-form validation exercise (static site; no message-delivery backend).
+- The original project includes client-side form validation; the published portfolio uses a direct LinkedIn contact link rather than a nonfunctional messaging form.
 - Direct links to the project source and task manager.
 
 ## Project 2 — To-Do List application
@@ -55,6 +55,6 @@ HTML5 · CSS3 · JavaScript · DOM · localStorage · Git · GitHub Pages
 
 ## Next steps
 
-Accessibility improvements, automated browser tests, and a reliable contact method for the portfolio.
+Further accessibility improvements and automated browser tests.
 
 **Author:** [David Samba Kambinda](https://github.com/davidsk-tech)
