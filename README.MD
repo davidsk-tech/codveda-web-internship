@@ -2,7 +2,7 @@
 
 A collection of practical web development tasks completed by **David Samba Kambinda** during the Codveda Technologies internship.
 
-[Live portfolio](https://davidsk-tech.github.io/codveda-web-internship/) · [Live To-Do app](https://davidsk-tech.github.io/codveda-web-internship/todo/) · [GitHub profile](https://github.com/davidsk-tech)
+[Portfolio (alternate host)](https://david-kambinda-portfolio.david-durkio-6420.chatgpt.site) · [GitHub Pages](https://davidsk-tech.github.io/codveda-web-internship/) · [Live To-Do app](https://davidsk-tech.github.io/codveda-web-internship/todo/) · [GitHub profile](https://github.com/davidsk-tech)
 
 ## Project 1 — Personal portfolio
 
@@ -24,6 +24,10 @@ A browser-based task manager built with vanilla JavaScript.
 - Automatically persist tasks in browser localStorage.
 - Validate blank input, render user-entered text using textContent, and handle malformed stored JSON.
 
+## Additional featured projects
+
+The current portfolio also showcases [FixTrack](https://fixtrack-api-5091.onrender.com) (a team repair and inventory web application; [team source](https://github.com/chahilapaulus1111-blip/FIXTRACK_PUBLIC_URL-)), a local copy of the NovaWatch design demonstration, and the DecodeLabs Python practice projects.
+
 ## Run locally
 
 No package manager or build tooling is required. Clone the repository and serve the published folder:
@@ -43,6 +47,8 @@ david-portfolio/          Original portfolio project
 david-todo-app-level2/    Original JavaScript task manager
 docs/                    GitHub Pages deployment
   todo/                  Published task manager
+  novawatch/             Published front-end demo
+  fixtrack.html          FixTrack team project case study
 ```
 
 ## Try it
